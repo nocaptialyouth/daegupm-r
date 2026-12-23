@@ -18,7 +18,8 @@
         "phone":  "1666-0114",
         "sources":  "https://www.knuh.kr/index.asp",
         "verification":  "공식 홈페이지 확인",
-        "notes":  "5기 상급종합병원(경북권역). 재활의학과 진료과 존재 확인. 전문의 수/산재 여부 전화 확인 필요"
+        "notes":  "5기 상급종합병원(경북권역). 재활의학과 진료과 존재 확인. 전문의 수/산재 여부 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "2",
@@ -39,7 +40,8 @@
         "phone":  "053-250-8114",
         "sources":  "나무위키(계명대학교 대구동산병원)",
         "verification":  "위키/공식 확인",
-        "notes":  "2025년 3월 재활의학과 신규 개설, 어린이재활의료센터 별관에서 진료. 성인 재활 범위 전화 확인 필요"
+        "notes":  "2025년 3월 재활의학과 신규 개설, 어린이재활의료센터 별관에서 진료. 성인 재활 범위 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "3",
@@ -52,7 +54,7 @@
         "careType":  "회복기/입원재활",
         "conditions":  "뇌졸중, 뇌손상 등 중추신경계 회복기 재활",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관",
-        "recovery":  "지정(제1~3기 연속)",
+        "recovery":  "지정(제3기)",
         "workersComp":  "근로복지공단 재활인증의료기관",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -60,7 +62,8 @@
         "phone":  "053-250-1100",
         "sources":  "의학신문(제3기 재활의료기관 명단)/근로복지공단 재활인증 현황",
         "verification":  "언론보도/공단 확인",
-        "notes":  "회복기 재활의료기관. 산재 재활인증 여부는 공단 현황에서 재확인 필요"
+        "notes":  "회복기 재활의료기관. 산재 재활인증 여부는 공단 현황에서 재확인 필요",
+        "category":  "회복기 지정"
     },
     {
         "id":  "4",
@@ -81,7 +84,8 @@
         "phone":  "1688-7770",
         "sources":  "https://www.fatima.or.kr/",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 진료과 개설 확인. 상세주소·전문의 수 전화 확인 필요"
+        "notes":  "재활의학과 진료과 개설 확인. 상세주소·전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "5",
@@ -102,7 +106,8 @@
         "phone":  "053-770-2000",
         "sources":  "https://daegu.dhu.ac.kr/",
         "verification":  "공식 홈페이지 확인",
-        "notes":  "대구·경북 유일 대학 한방병원. 2024.10 수성구 상동에서 동구 혁신도시로 이전. 한방재활의학과·재활의학과 모두 진료과 개설"
+        "notes":  "대구·경북 유일 대학 한방병원. 2024.10 수성구 상동에서 동구 혁신도시로 이전. 한방재활의학과·재활의학과 모두 진료과 개설",
+        "category":  "한방"
     },
     {
         "id":  "6",
@@ -123,7 +128,8 @@
         "phone":  "053-957-5000",
         "sources":  "https://suwol.kr/",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "한방재활의학과 전문의 진료 확인. 상세주소·전화 전화확인 필요"
+        "notes":  "한방재활의학과 전문의 진료 확인. 상세주소·전화 전화확인 필요",
+        "category":  "한방"
     },
     {
         "id":  "7",
@@ -144,7 +150,8 @@
         "phone":  "053-560-7575",
         "sources":  "HIRA 병원정보(hospInfoAjax)",
         "verification":  "HIRA 확인",
-        "notes":  "대구서남권 책임의료기관으로 지정. HIRA상 재활의학과 확인"
+        "notes":  "대구서남권 책임의료기관으로 지정. HIRA상 재활의학과 확인",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "8",
@@ -165,7 +172,8 @@
         "phone":  "053-571-6000",
         "sources":  "http://www.j-hospital.com/",
         "verification":  "공식 홈페이지 확인",
-        "notes":  "\"요양병원이 아닌 재활치료 병원\"으로 소개. 재활의학과 전문의 수 전화 확인 필요"
+        "notes":  "\"요양병원이 아닌 재활치료 병원\"으로 소개. 재활의학과 전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "9",
@@ -186,7 +194,8 @@
         "phone":  "053-570-7600",
         "sources":  "Daum 팁(dgsbgh.daegumc.co.kr 인용)",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "대구의료원 계열 공립 요양병원으로 추정. 전화 확인 필요"
+        "notes":  "대구의료원 계열 공립 요양병원으로 추정. 전화 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "10",
@@ -207,7 +216,8 @@
         "phone":  "1522-3114",
         "sources":  "위키백과(영남대학교병원)/공식 홈페이지",
         "verification":  "위키/공식 확인",
-        "notes":  "5기 상급종합병원(경북권역). 재활의학과 전문의 수 전화 확인 필요"
+        "notes":  "5기 상급종합병원(경북권역). 재활의학과 전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "11",
@@ -228,7 +238,8 @@
         "phone":  "1688-0077",
         "sources":  "https://www.dcmc.co.kr/",
         "verification":  "공식 홈페이지 확인",
-        "notes":  "5기 상급종합병원(경북권역). 재활의학과 전문의 수 전화 확인 필요"
+        "notes":  "5기 상급종합병원(경북권역). 재활의학과 전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "12",
@@ -249,7 +260,8 @@
         "phone":  "053-650-8080",
         "sources":  "https://durc.daegu.ac.kr/",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "물리치료사 9명, 작업치료사 6명, 언어치료사 2명 확인(홈페이지). 소아·성인 재활 모두 진료"
+        "notes":  "물리치료사 9명, 작업치료사 6명, 언어치료사 2명 확인(홈페이지). 소아·성인 재활 모두 진료",
+        "category":  "의원"
     },
     {
         "id":  "13",
@@ -270,7 +282,8 @@
         "phone":  "053-624-7100",
         "sources":  "하이닥 병원정보",
         "verification":  "하이닥 확인",
-        "notes":  "진료과목 재활의학과 확인. 전문의 수 전화 확인 필요"
+        "notes":  "진료과목 재활의학과 확인. 전문의 수 전화 확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "14",
@@ -291,7 +304,8 @@
         "phone":  "053-625-3000",
         "sources":  "http://www.dgtsh.co.kr/",
         "verification":  "후보/전화확인",
-        "notes":  "재활의학과 전문의 여부·물리치료실 규모 전화 확인 필요"
+        "notes":  "재활의학과 전문의 여부·물리치료실 규모 전화 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "15",
@@ -312,7 +326,8 @@
         "phone":  "053-215-0119",
         "sources":  "http://www.nydshospital.com/",
         "verification":  "후보/전화확인",
-        "notes":  "영남대병원 인근 위치. 재활치료 프로그램 전화 확인 필요"
+        "notes":  "영남대병원 인근 위치. 재활치료 프로그램 전화 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "16",
@@ -333,7 +348,8 @@
         "phone":  "053-200-2064",
         "sources":  "근로복지공단 재활인증의료기관 현황(대구북부지사)",
         "verification":  "공단 확인",
-        "notes":  "산재 재활인증의료기관 명단 대구북부지사 확인"
+        "notes":  "산재 재활인증의료기관 명단 대구북부지사 확인",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "17",
@@ -354,7 +370,8 @@
         "phone":  "053-320-2500",
         "sources":  "http://www.tcmcch.co.kr/",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 개설 여부 및 전문의 수 전화 확인 필요"
+        "notes":  "재활의학과 개설 여부 및 전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "18",
@@ -375,7 +392,8 @@
         "phone":  "053-715-7773",
         "sources":  "메디우스/근로복지공단",
         "verification":  "공식/공단 확인",
-        "notes":  "근로복지공단 직영 산재 재활전문병원. 공단 현황 전화번호 반영"
+        "notes":  "근로복지공단 직영 산재 재활전문병원. 공단 현황 전화번호 반영",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "19",
@@ -388,7 +406,7 @@
         "careType":  "회복기/입원재활",
         "conditions":  "뇌졸중, 뇌손상, 척수손상 등 회복기 재활",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관",
-        "recovery":  "지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "근로복지공단 재활인증의료기관",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -396,7 +414,8 @@
         "phone":  "053-320-1909",
         "sources":  "의학신문(제3기 재활의료기관 명단)/근로복지공단 재활인증 현황",
         "verification":  "언론보도/공단 확인",
-        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영"
+        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영",
+        "category":  "회복기 지정"
     },
     {
         "id":  "20",
@@ -409,7 +428,7 @@
         "careType":  "회복기/입원재활",
         "conditions":  "뇌졸중, 뇌손상 등 회복기 재활",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관",
-        "recovery":  "지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "근로복지공단 재활인증의료기관",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -417,7 +436,8 @@
         "phone":  "053-310-7114",
         "sources":  "의학신문(제3기 재활의료기관 명단)/근로복지공단 재활인증 현황",
         "verification":  "언론보도/공단 확인",
-        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영"
+        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영",
+        "category":  "회복기 지정"
     },
     {
         "id":  "21",
@@ -430,7 +450,7 @@
         "careType":  "회복기/입원재활",
         "conditions":  "뇌졸중, 뇌손상 등 회복기 재활",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관",
-        "recovery":  "지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "근로복지공단 재활인증의료기관",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -438,7 +458,8 @@
         "phone":  "053-259-8800",
         "sources":  "의학신문(제3기 재활의료기관 명단)/근로복지공단 재활인증 현황",
         "verification":  "언론보도/공단 확인",
-        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영"
+        "notes":  "회복기+산재 재활인증 중복 핵심기관. 공단 현황 전화번호 반영",
+        "category":  "회복기 지정"
     },
     {
         "id":  "22",
@@ -459,7 +480,8 @@
         "phone":  "053-353-9698",
         "sources":  "Daum 팁(pamfreeclinic.com 인용)",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "상세주소·전화 전화확인 필요"
+        "notes":  "상세주소·전화 전화확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "23",
@@ -480,7 +502,8 @@
         "phone":  "053-957-0075",
         "sources":  "Daum 팁(parkhospital.co.kr 인용)",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 전문의 여부 전화 확인 필요"
+        "notes":  "재활의학과 전문의 여부 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "24",
@@ -501,7 +524,8 @@
         "phone":  "053-384-9119",
         "sources":  "Daum 팁(newlife9119.co.kr 인용)",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 전문의 여부 전화 확인 필요"
+        "notes":  "재활의학과 전문의 여부 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "25",
@@ -514,7 +538,7 @@
         "careType":  "회복기/입원재활+로봇재활",
         "conditions":  "뇌졸중, 중추신경계 재활, 로봇재활치료",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관/한국로봇산업진흥원 국책사업 선정",
-        "recovery":  "지정(수성구 유일)",
+        "recovery":  "지정(제3기)",
         "workersComp":  "근로복지공단 재활인증의료기관",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -522,7 +546,8 @@
         "phone":  "053-740-1000",
         "sources":  "의학신문/양파티브이뉴스/근로복지공단 재활인증 현황",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "수성구 유일 회복기 재활의료기관지정병원. 간호간병통합병동 3개 운영(언론보도)"
+        "notes":  "수성구 유일 회복기 재활의료기관지정병원. 간호간병통합병동 3개 운영(언론보도)",
+        "category":  "회복기 지정"
     },
     {
         "id":  "26",
@@ -543,7 +568,8 @@
         "phone":  "1577-6622",
         "sources":  "위키백과(계명대학교 동산병원)/근로복지공단 재활인증 현황",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "2019년 신당동 이전, 대구경북권 최대 규모 상급종합병원(930병상)"
+        "notes":  "2019년 신당동 이전, 대구경북권 최대 규모 상급종합병원(930병상)",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "27",
@@ -556,7 +582,7 @@
         "careType":  "회복기/입원재활",
         "conditions":  "뇌졸중 후유증, 중추신경계 재활, 혈액투석·인공신장실 병행",
         "specialty":  "보건복지부 제3기 회복기 재활의료기관",
-        "recovery":  "지정",
+        "recovery":  "지정(제3기)",
         "workersComp":  "확인필요",
         "autoInsurance":  "확인필요",
         "dayRehab":  "확인필요",
@@ -564,7 +590,8 @@
         "phone":  "053-620-7339",
         "sources":  "의학신문(제3기 재활의료기관 명단)/공식 홈페이지(의료진)",
         "verification":  "언론보도/공식 확인",
-        "notes":  "재활의학과 전문의 3명 이상 홈페이지에서 확인(김영현·이소현·양호철 등)"
+        "notes":  "재활의학과 전문의 3명 이상 홈페이지에서 확인(김영현·이소현·양호철 등)",
+        "category":  "회복기 지정"
     },
     {
         "id":  "28",
@@ -585,7 +612,8 @@
         "phone":  "053-563-1000",
         "sources":  "근로복지공단 재활인증의료기관 현황(대구서부지사)",
         "verification":  "공단 확인",
-        "notes":  "산재 재활인증의료기관. 재활의학과 전문의 수 HIRA/전화 확인 필요"
+        "notes":  "산재 재활인증의료기관. 재활의학과 전문의 수 HIRA/전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "29",
@@ -606,7 +634,8 @@
         "phone":  "053-760-1000",
         "sources":  "근로복지공단 재활인증의료기관 현황(대구서부지사)",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 전문의 수 전화 확인 필요"
+        "notes":  "재활의학과 전문의 수 전화 확인 필요",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "30",
@@ -627,7 +656,8 @@
         "phone":  "053-423-3105",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "기존 원본 누락. 대구 재활의학과 목록에 확인되어 추가"
+        "notes":  "기존 원본 누락. 대구 재활의학과 목록에 확인되어 추가",
+        "category":  "의원"
     },
     {
         "id":  "31",
@@ -648,7 +678,8 @@
         "phone":  "053-210-1234",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "기존 원본 누락. 주소·전화 HIRA 재확인 필요"
+        "notes":  "기존 원본 누락. 주소·전화 HIRA 재확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "32",
@@ -669,7 +700,8 @@
         "phone":  "053-621-0222",
         "sources":  "https://mobile.hidoc.co.kr/find/result/view/H0000162624",
         "verification":  "HIRA기반/전화확인",
-        "notes":  "하이닥 병원정보상 HIRA 기반, 진료과목 재활의학과 확인"
+        "notes":  "하이닥 병원정보상 HIRA 기반, 진료과목 재활의학과 확인",
+        "category":  "의원"
     },
     {
         "id":  "33",
@@ -690,7 +722,8 @@
         "phone":  "053-213-2300",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 진료과목 노출. HIRA 상세와 전화 확인 필요"
+        "notes":  "재활의학과 진료과목 노출. HIRA 상세와 전화 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "34",
@@ -711,7 +744,8 @@
         "phone":  "053-985-0075",
         "sources":  "https://mobile.hidoc.co.kr/find/result/view/H0000161322",
         "verification":  "HIRA기반/전화확인",
-        "notes":  "하이닥 병원정보상 HIRA 기반, 진료과목 재활의학과 확인"
+        "notes":  "하이닥 병원정보상 HIRA 기반, 진료과목 재활의학과 확인",
+        "category":  "의원"
     },
     {
         "id":  "35",
@@ -732,7 +766,8 @@
         "phone":  "053-710-9975",
         "sources":  "https://medieus.com/sub_detail/hospital_detail.asp?hos_num=83920",
         "verification":  "보강/전화확인",
-        "notes":  "메디우스 병원정보상 주소·전화 확인"
+        "notes":  "메디우스 병원정보상 주소·전화 확인",
+        "category":  "의원"
     },
     {
         "id":  "36",
@@ -753,7 +788,8 @@
         "phone":  "053-957-7551",
         "sources":  "https://www.welfarehello.com/recommend-policy/situation/emergency/%EB%8F%99%EB%8C%80%EA%B5%AC%EC%9A%94%EC%96%91%EB%B3%91%EC%9B%90--15791",
         "verification":  "후보/전화확인",
-        "notes":  "진료과목 재활의학과 노출. 전문의 수는 HIRA 재확인 필요"
+        "notes":  "진료과목 재활의학과 노출. 전문의 수는 HIRA 재확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "37",
@@ -774,7 +810,8 @@
         "phone":  "053-262-2626",
         "sources":  "https://ddoga.co.kr/ltch/13/JDQ4MTYyMiM4MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ5MiQ0NjEwMDIjNDEjJDEjJDgjJDgz/W01",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "또가/공공데이터 기반 정보상 재활의학과 전문의 2명, 요양병원 평가 4등급"
+        "notes":  "또가/공공데이터 기반 정보상 재활의학과 전문의 2명, 요양병원 평가 4등급",
+        "category":  "요양병원"
     },
     {
         "id":  "38",
@@ -795,7 +832,8 @@
         "phone":  "053-572-9222",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "재활의학과 전문의가 아닌 진료과목 보유 후보일 수 있어 HIRA 확인 필요"
+        "notes":  "재활의학과 전문의가 아닌 진료과목 보유 후보일 수 있어 HIRA 확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "39",
@@ -816,7 +854,8 @@
         "phone":  "053-353-9698",
         "sources":  "https://medieus.com/sub_detail/hospital_detail.asp?hos_num=13497",
         "verification":  "보강/전화확인",
-        "notes":  "메디우스 병원정보상 주소·전화 확인"
+        "notes":  "메디우스 병원정보상 주소·전화 확인",
+        "category":  "의원"
     },
     {
         "id":  "40",
@@ -837,7 +876,8 @@
         "phone":  "053-357-0033",
         "sources":  "https://widocs.com/finder/hospital/%EC%B0%B8%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EB%8C%80%EA%B5%AC%EB%B6%81%EA%B5%AC/",
         "verification":  "보강/전화확인",
-        "notes":  "의료진 1명/전문의 1명으로 노출. HIRA 재확인 필요"
+        "notes":  "의료진 1명/전문의 1명으로 노출. HIRA 재확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "41",
@@ -856,9 +896,10 @@
         "dayRehab":  "해당없음",
         "address":  "대구 수성구 두산동/범어4동 권역",
         "phone":  "053-759-8275",
-        "sources":  "https://www.footmed.or.kr/bbs/board.php?bo_table=s65\u0026sca=%EF%BF%BD%EB%B1%B8\u0026wr_id=25",
+        "sources":  "https://www.footmed.or.kr/bbs/board.php?bo_table=s65&sca=%EF%BF%BD%EB%B1%B8&wr_id=25",
         "verification":  "보강/전화확인",
-        "notes":  "재활의학과 전문의 의원으로 노출. 현 위치·주소 HIRA 확인 필요"
+        "notes":  "재활의학과 전문의 의원으로 노출. 현 위치·주소 HIRA 확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "42",
@@ -879,7 +920,8 @@
         "phone":  "053-766-1357",
         "sources":  "https://mobile.hidoc.co.kr/find/result/view/H0000239276",
         "verification":  "HIRA기반/전화확인",
-        "notes":  "하이닥 병원정보상 HIRA 기반, 재활의학과 및 전문의 정보 확인"
+        "notes":  "하이닥 병원정보상 HIRA 기반, 재활의학과 및 전문의 정보 확인",
+        "category":  "의원"
     },
     {
         "id":  "43",
@@ -900,7 +942,8 @@
         "phone":  "053-784-9698",
         "sources":  "https://www.modoodoc.com/hospital/43394/%EC%8B%A0%ED%86%B5%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%9B%90-%EB%8C%80%EA%B5%AC-%EB%B2%94%EB%AC%BC%EB%8F%99",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "모두닥 병원정보 확인. 전화·전문의 수 HIRA 확인 필요"
+        "notes":  "모두닥 병원정보 확인. 전화·전문의 수 HIRA 확인 필요",
+        "category":  "의원"
     },
     {
         "id":  "44",
@@ -921,7 +964,8 @@
         "phone":  "053-766-5555",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQ1IyQ4MiQzNjE0ODEjNTEjJDEjJDIjJDgz",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "HIRA 병원정보상 재활의학과 전문의 1명, 물리치료사 34명·작업치료사 19명 확인"
+        "notes":  "HIRA 병원정보상 재활의학과 전문의 1명, 물리치료사 34명·작업치료사 19명 확인",
+        "category":  "요양병원"
     },
     {
         "id":  "45",
@@ -942,7 +986,8 @@
         "phone":  "053-763-2000",
         "sources":  "https://www.hanfamily.or.kr/introduction/overview.html",
         "verification":  "보강/전화확인",
-        "notes":  "공식 홈페이지상 도심속 요양/재활병원 표기. 전문의 수는 보조 출처 기준으로 재확인 필요"
+        "notes":  "공식 홈페이지상 도심속 요양/재활병원 표기. 전문의 수는 보조 출처 기준으로 재확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "46",
@@ -963,7 +1008,8 @@
         "phone":  "053-819-2004",
         "sources":  "https://my-doctor.io/hospital/deptHub/list/region/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC-%EC%A0%84%EC%B2%B4-%EB%8C%80%EA%B5%AC-%EC%88%98%EC%84%B1%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "수성구 재활의학과 전체 목록에 노출. HIRA 상세 확인 필요"
+        "notes":  "수성구 재활의학과 전체 목록에 노출. HIRA 상세 확인 필요",
+        "category":  "요양병원"
     },
     {
         "id":  "47",
@@ -984,7 +1030,8 @@
         "phone":  "053-633-7979",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%9C%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "달서구 재활의학과 목록에 확인되어 추가"
+        "notes":  "달서구 재활의학과 목록에 확인되어 추가",
+        "category":  "의원"
     },
     {
         "id":  "48",
@@ -1005,7 +1052,8 @@
         "phone":  "053-562-7582",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%9C%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 1명으로 노출"
+        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 1명으로 노출",
+        "category":  "의원"
     },
     {
         "id":  "49",
@@ -1026,7 +1074,8 @@
         "phone":  "053-525-7570",
         "sources":  "https://oneteam-rehab.com/hospitalInfo/timeAddress",
         "verification":  "공식/전화확인",
-        "notes":  "공식 홈페이지상 주소·진료과목 확인"
+        "notes":  "공식 홈페이지상 주소·진료과목 확인",
+        "category":  "의원"
     },
     {
         "id":  "50",
@@ -1047,7 +1096,8 @@
         "phone":  "053-641-9200",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%9C%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 기관으로 노출"
+        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 기관으로 노출",
+        "category":  "비회복기 병원"
     },
     {
         "id":  "51",
@@ -1068,7 +1118,8 @@
         "phone":  "053-652-2220",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%9C%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 요양병원으로 노출"
+        "notes":  "달서구 재활의학과 목록상 재활의학과 전문의 요양병원으로 노출",
+        "category":  "요양병원"
     },
     {
         "id":  "52",
@@ -1089,7 +1140,8 @@
         "phone":  "053-637-3375",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "진료과목에 재활의학과·한방재활 관련 과목 노출. HIRA 확인 필요"
+        "notes":  "진료과목에 재활의학과·한방재활 관련 과목 노출. HIRA 확인 필요",
+        "category":  "한방"
     },
     {
         "id":  "53",
@@ -1110,7 +1162,8 @@
         "phone":  "053-643-5000",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EC%A0%84%EC%B2%B4%EB%B3%91%EC%9B%90/%EB%8C%80%EA%B5%AC-%EB%8B%AC%EC%84%9C%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "동구점 외 달서구 월성동 병원 후보로 보강. 지점명 확인 필요"
+        "notes":  "동구점 외 달서구 월성동 병원 후보로 보강. 지점명 확인 필요",
+        "category":  "한방"
     },
     {
         "id":  "54",
@@ -1131,7 +1184,8 @@
         "phone":  "053-556-9900",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "대구 재활의학과 목록에 진료과목으로 노출"
+        "notes":  "대구 재활의학과 목록에 진료과목으로 노출",
+        "category":  "한방"
     },
     {
         "id":  "55",
@@ -1152,7 +1206,8 @@
         "phone":  "053-559-7777",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "대구 재활의학과 목록에 진료과목으로 노출"
+        "notes":  "대구 재활의학과 목록에 진료과목으로 노출",
+        "category":  "한방"
     },
     {
         "id":  "56",
@@ -1173,7 +1228,8 @@
         "phone":  "053-762-1400",
         "sources":  "https://my-doctor.io/dept-hub/%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC/%EB%8C%80%EA%B5%AC",
         "verification":  "HIRA·공식정보 확인",
-        "notes":  "대구 재활의학과 목록에 재활의학과·한방재활의학과 진료과목 노출"
+        "notes":  "대구 재활의학과 목록에 재활의학과·한방재활의학과 진료과목 노출",
+        "category":  "요양병원"
     },
     {
         "id":  "57",
@@ -1194,7 +1250,8 @@
         "phone":  "053-626-9988",
         "sources":  "https://ddoga.co.kr/ltch/13/JDQ4MTYyMiM4MSMkMSMkMCMkOTkkNTgxMzUxIzIxIyQxIyQxIyQ5OSQzNjEyMjIjNTEjJDEjJDYjJDgz/W01",
         "verification":  "후보/전화확인",
-        "notes":  "재활의학과 전문의는 확인되지 않아 보호자 안내 시 재활전문기관으로 분류 금지"
+        "notes":  "재활의학과 전문의는 확인되지 않아 보호자 안내 시 재활전문기관으로 분류 금지",
+        "category":  "요양병원"
     },
     {
         "id":  "58",
@@ -1215,6 +1272,7 @@
         "phone":  "054-382-0922",
         "sources":  "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTYyMiM4MSMkMiMkMCMkMDAkNDgxOTYxIzIxIyQyIyQ5IyQwMCQzNjE4MzIjNDEjJDEjJDQjJDgz",
         "verification":  "HIRA 확인",
-        "notes":  "군위군은 재활의학과 기관이 거의 없어 대체 통증·물리치료 후보로만 분류"
+        "notes":  "군위군은 재활의학과 기관이 거의 없어 대체 통증·물리치료 후보로만 분류",
+        "category":  "의원"
     }
 ];
